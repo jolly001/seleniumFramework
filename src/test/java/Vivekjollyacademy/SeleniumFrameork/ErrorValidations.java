@@ -32,7 +32,7 @@ public class ErrorValidations extends BaseTest {
 		String password = "Manjhd";
 		String expectedErrorMsg = "Incorrect email or password.";
 		String actualErrorMsg = landingPage.errorValidations(email, password);
-		System.out.println("from test file" + actualErrorMsg);
+		//System.out.println("from test file" + actualErrorMsg);
 		Assert.assertEquals(actualErrorMsg, expectedErrorMsg);
 
 	}
